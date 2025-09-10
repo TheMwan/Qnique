@@ -1,0 +1,140 @@
+z/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f4f2;
+    margin: 0;
+    padding: 20px;
+}
+
+.adjust-container {
+    max-width: 900px;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Header Section */
+.adjust-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f7e3db;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.adjust-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-add-adjust {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-add-adjust:hover {
+    background-color: #45a049;
+}
+
+.btn-export {
+    background-color: #c49a82;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-export:hover {
+    background-color: #b18370;
+}
+
+/* Filter Section */
+.filter-section {
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.filter-group input {
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* History Section */
+.history-section {
+    padding: 20px;
+}
+
+.history-section h3 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* History Table */
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.history-table, th, td {
+    border: 1px solid #ddd;
+}
+
+.history-table th, .history-table td {
+    padding: 12px;
+    text-align: left;
+}
+
+.history-table th {
+    background-color: #f7e3db;
+    font-weight: bold;
+}
+
+.history-table td {
+    color: #666;
+}
+
+.no-data {
+    text-align: center;
+    color: #999;
+}
+
+.info-icon {
+    color: #888;
+    cursor: pointer;
+}

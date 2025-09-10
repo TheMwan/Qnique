@@ -1,0 +1,294 @@
+.fade-in {
+    animation: fade-in 400ms linear ;
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  .fade-in-down {
+    animation: fade-in-down 1s ease ;
+  }
+  @keyframes fade-in-down {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  
+  /* Basic styling */
+  
+  .header {
+    width: 100%;
+    background-color: #6d4c41;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    border-radius: 29px;
+  }
+
+/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f4f2;
+    margin: 0;
+    padding: 20px;
+}
+
+  
+  /* Sidebar styling */
+  .sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #6d4c41; /* Coffee color */
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+  }
+  
+  .sidenav a {
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #f8f4f2; /* Soft beige for readability */
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .sidenav a:hover {
+    color: #f1f1f1;
+  }
+  
+  .sidenav .closebtn {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 36px;
+    color: #f8f4f2;
+    cursor: pointer;
+  }
+  
+  #main {
+    transition: margin-left 0.5s;
+    padding: 16px;
+  }
+  
+  /* Header styling with user name */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .open-btn {
+    font-size: 30px;
+    cursor: pointer;
+    color: #ffffff;
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #333;
+    flex: 1;
+    text-align: center;
+  }
+  
+  .user-name {
+    font-size: 30px;
+    color: #ffffff;
+    margin-left: auto;
+    margin-right: 20px;
+  }
+  
+/* Page Container */
+.page-container {
+    max-width: 800px;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 29px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Header Styling */
+h1 {
+    font-size: 1.5rem;
+    color: #333;
+    text-align: left;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    background-color: #f7e3db;
+    padding: 20px;
+    border-radius: 29px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+/* Icon in Header */
+h1::before {
+    content: "🏢";
+    margin-right: 8px;
+}
+
+/* Filter Section */
+.filter-section {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-section label {
+    font-weight: bold;
+    color: #666;
+}
+
+.filter-section input,
+.filter-section select {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 160px;
+}
+
+.filter-section input[type="date"] {
+    width: auto;
+}
+
+/* Search Button */
+.btn-search {
+    background-color: #b68373;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.btn-search:hover {
+    background-color: #a97065;
+}
+
+/* Button Icon */
+.btn-search::before {
+    content: "🔍";
+    margin-right: 8px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #f7d6c1;
+    color: #333;
+    font-weight: bold;
+}
+
+td {
+    color: #666;
+}
+
+/* No Data Available Row */
+.no-data {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+/* Info Icon in Table */
+.info-icon {
+    color: #888;
+    background-color: #e0e0e0;
+    padding: 5px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Pagination Section */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    font-size: 0.9rem;
+}
+
+.pagination select {
+    padding: 5px;
+    font-size: 1rem;
+}
+
+.pagination-controls button {
+    background-color: #eee;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.pagination-controls button:hover {
+    background-color: #ddd;
+}
+
+/* Items per page text */
+.pagination span {
+    font-weight: bold;
+    color: #666;
+}
+
+.logo {
+    height: 70px;
+    width: 155px;
+    padding: 10px 10px;
+    margin-left: 10px;
+  }
+
+.btn-tf {
+    background-color: #a3776f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 29px;
+    cursor: pointer;
+}
+
+.btn-tf:hover {
+    background-color: #94665f;
+}

@@ -1,0 +1,263 @@
+.fade-in {
+    animation: fade-in 400ms linear ;
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+.fade-in-down {
+    animation: fade-in-down 1s ease ;
+  }
+  @keyframes fade-in-down {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+.header {
+    width: 100%;
+    background-color: #6d4c41;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    border-radius: 29px;
+}
+
+  .logo {
+    height: 70px;
+    width: 155px;
+    padding: 10px 10px;
+    margin-left: 10px;
+}
+
+ 
+  /* Sidebar styling */
+  .sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #6d4c41; /* Coffee color */
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+  }
+  
+  .sidenav a {
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #f8f4f2; /* Soft beige for readability */
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .sidenav a:hover {
+    color: #f1f1f1;
+  }
+  
+  .sidenav .closebtn {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 36px;
+    color: #f8f4f2;
+    cursor: pointer;
+  }
+  
+  #main {
+    transition: margin-left 0.5s;
+    padding: 16px;
+  }
+  
+  /* Header styling with user name */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .open-btn {
+    font-size: 30px;
+    cursor: pointer;
+    color: #ffffff;
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #333;
+    flex: 1;
+    text-align: center;
+  }
+  
+  .user-name {
+    font-size: 30px;
+    color: #ffffff;
+    margin-left: auto;
+    margin-right: 20px;
+  }
+  
+/* Basic styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f4f2;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+.report-container {
+    max-width: 1200px;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 29px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 20px 30px;
+    margin-top: 30px;
+}
+
+/* Header Section */
+.report-header {
+    background-color: #f7e3db;
+    padding: 20px;
+    border-radius: 29px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.report-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Filter Section */
+.filter-section {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.filter-group {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.filter-group input, .filter-group select {
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn-search {
+    background-color: #a3776f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 29px;
+    cursor: pointer;
+}
+
+.btn-search:hover {
+    background-color: #94665f;
+}
+
+.btn-export {
+    background-color: #c49a82;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 29px;
+    cursor: pointer;
+}
+
+.btn-export:hover {
+    background-color: #b18370;
+}
+
+/* Filter Tags */
+.filter-tags {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.filter-tag {
+    background-color: #f0d9d0;
+    color: #555;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Checkbox Option */
+.options {
+    padding: 0 20px 20px;
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Data Table */
+.data-table {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f7e3db;
+    font-weight: bold;
+}
+
+td {
+    color: #666;
+}

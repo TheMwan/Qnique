@@ -1,0 +1,163 @@
+/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f4f2;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Page Container */
+.page-container {
+    max-width: 1200px;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+/* Header Styling */
+.requisition-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-add-requisition {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-add-requisition:hover {
+    background-color: #45A049;
+}
+
+/* Filter Section */
+.filter-section {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+}
+
+.filter-group label {
+    font-weight: bold;
+    color: #666;
+}
+
+.filter-group input,
+.filter-group select {
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.btn-search, .btn-export {
+    background-color: #b68373;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-search:hover, .btn-export:hover {
+    background-color: #a97065;
+}
+
+/* Data Table */
+.data-table {
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #f7d6c1;
+    color: #333;
+    font-weight: bold;
+}
+
+td {
+    color: #666;
+}
+
+/* No Data Row */
+.no-data {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+/* Action Icons */
+.info-icon {
+    color: #888;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.delete-icon {
+    color: #e74c3c;
+    cursor: pointer;
+}
+
+/* Pagination Section */
+.pagination {
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.pagination select {
+    padding: 5px;
+    font-size: 1rem;
+}
+
+.pagination-controls button {
+    background-color: #eee;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+.pagination-controls button:hover {
+    background-color: #ddd;
+}
+
+.pagination span {
+    font-weight: bold;
+    color: #666;
+}
